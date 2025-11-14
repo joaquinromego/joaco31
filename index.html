@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12. Mostrar números pares del 1 al 20 y la suma de ellos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eaf3ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 400px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h2 {
+      background-color: #e3f0ff;
+      padding: 10px;
+      border-radius: 5px;
+      color: #003366;
+    }
+
+    p {
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .output {
+      background-color: #e8ffe8;
+      border: 1px dashed #00a000;
+      border-radius: 5px;
+      padding: 10px;
+      min-height: 120px;
+      text-align: left;
+      font-family: monospace;
+      white-space: pre-line;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>🧮 Ejercicio 12: Mostrar números pares del 1 al 20 y la suma de ellos</h2>
+    <p>Usa un bucle for, una condición if (i % 2 == 0) y una variable suma.</p>
+    <div class="output" id="resultado">Haz clic para ejecutar.</div>
+    <button onclick="mostrarParesYSuma()">¡Mostrar Pares y Suma!</button>
+  </div>
+
+  <script>
+    function mostrarParesYSuma() {
+      let salida = "";
+      let suma = 0;
+
+      for (let i = 1; i <= 20; i++) {
+        if (i % 2 == 0) {
+          salida += i + "\n";
+          suma += i;
+        }
+      }
+
+      salida += "\nLa suma de los pares es: " + suma;
+      document.getElementById("resultado").textContent = salida;
+    }
+  </script>
+</body>
+</html>
